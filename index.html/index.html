@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Required Meta Tags -->
+  <meta charset="UTF-8" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Mahad Ali | Web Developer</title>
+  <link rel="icon" href="favicon.ico" type="image/x-icon" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+
+  <style>
+
+    * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Hero Section */
+.hero {
+  height: 100vh;
+  width: 100%;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url("blue-smooth-wall-textured-background\ -\ Copy-min.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  padding: 0 20px;
+}
+
+/* Heading */
+.hero h1 {
+  font-size: 90px;
+  font-weight: 600;
+}
+
+/* Colored name part */
+.name {
+  color: rgb(0, 174, 255);
+}
+
+/* Subheading */
+.subtitle {
+  margin-top: 15px;
+  font-size: 18px;
+  color: #ddd;
+  max-width: 600px;
+  line-height: 1.6;
+}
+
+/* Button */
+.btn {
+  margin-top: 30px;
+  background-color: rgb(0, 174, 255);
+  padding: 12px 30px;
+  text-decoration: none;
+  color: #fff;
+  font-weight: bold;
+  letter-spacing: 1px;
+  border-radius: 3px;
+  transition: background 0.3s ease;
+}
+
+.btn:hover {
+  background-color: rgb(0, 81, 255);
+}
+
+/* Contact Section */
+.contact {
+  padding-top: 100px;
+}
+
+.hero img {
+  width: 150px;
+  display: block;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+/* ========================= */
+/* ✅ MEDIA QUERIES */
+/* ========================= */
+
+/* For Tablets (max width 768px) */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 50px;
+  }
+  .subtitle {
+    font-size: 16px;
+    max-width: 90%;
+  }
+  .btn {
+    font-size: 14px;
+    padding: 10px 25px;
+  }
+  .hero img {
+    width: 120px;
+  }
+  .contact p {
+    font-size: 14px;
+  }
+}
+
+/* For Mobile (max width 480px) */
+@media (max-width: 480px) {
+  .hero h1 {
+    font-size: 36px;
+  }
+  .subtitle {
+    font-size: 14px;
+    line-height: 1.4;
+  }
+  .btn {
+    font-size: 12px;
+    padding: 8px 20px;
+  }
+  .hero img {
+    width: 100px;
+  }
+  .contact {
+    padding-top: 60px;
+  }
+}
+
+  </style>
+</head>
+
+<body>
+  <div class="hero">
+    <img src="logo2.png" alt="">
+    <h1>Hi! I'm <span class="name">Mahad.</span></h1>
+    <p class="subtitle">Creative Web Developer from Lahore, Pakistan — turning ideas into responsive websites</p>
+    <a href="about.html" class="btn">MORE ABOUT ME</a>
+    <div class="contact">
+      <p>Let's work together on <br><br> CodeCrafters.dev@gmail.com<br>
+          +92 329 6282420 <br>
+          +92 316 4843965 </p>
+
+      <hr>
+    </div>
+  </div>
+</body>
+</html>
